@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mothlight Gambit — a lantern card duel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <div id="fireflies" aria-hidden="true"></div>
+
+  <header id="topbar">
+    <div id="brand">
+      <span id="brand-mark">▲</span>
+      <div>
+        <h1 id="game-title">MOTHLIGHT GAMBIT</h1>
+        <p id="game-subtitle">Outplay the Moth Queen. Read her intent. Counter her suit.</p>
+      </div>
+    </div>
+    <div id="round-badge">ROUND <b id="round-num">1</b></div>
+    <div id="score-badge">SCORE <b id="score-num">0</b></div>
+  </header>
+
+  <section id="table">
+    <div id="queen-side">
+      <div id="queen-portrait" aria-label="The Moth Queen">
+        <div class="wing wing-left"></div>
+        <div class="wing wing-right"></div>
+        <div id="queen-body">
+          <div id="queen-crown">♛</div>
+          <div id="queen-eyes"><span></span><span></span></div>
+          <div id="queen-mouth"></div>
+        </div>
+        <div id="queen-name">THE MOTH QUEEN</div>
+      </div>
+      <div id="queen-panel">
+        <div class="hp-row">
+          <span class="hp-label">QUEEN HP</span>
+          <div class="hp-bar"><div id="queen-hp-fill"></div></div>
+          <b id="queen-hp-text">38 / 38</b>
+        </div>
+        <div id="queen-status"></div>
+        <div id="intent-box">
+          <div id="intent-kicker">⚠ HER INTENT — COUNTER IT</div>
+          <div id="intent-main">—</div>
+          <div id="intent-hint"></div>
+        </div>
+        <div id="queen-hand-label">HER HAND</div>
+        <div id="queen-hand"></div>
+      </div>
+    </div>
+
+    <div id="center-lane">
+      <div id="lantern">
+        <div id="lantern-flame"></div>
+        <div id="lantern-glass"></div>
+        <div id="lantern-base"></div>
+      </div>
+      <div id="banner"></div>
+      <div id="battle-log"></div>
+      <div id="played-slot"></div>
+    </div>
+
+    <div id="keeper-side">
+      <div id="keeper-panel">
+        <div class="hp-row">
+          <span class="hp-label">YOUR HP</span>
+          <div class="hp-bar keeper"><div id="keeper-hp-fill"></div></div>
+          <b id="keeper-hp-text">32 / 32</b>
+        </div>
+        <div id="keeper-status"></div>
+        <div id="wicks-row">
+          <span id="wicks-label">WICKS</span>
+          <span id="wicks-pips"></span>
+          <span id="deck-count"></span>
+        </div>
+        <div id="resonance-box">RESONANCE <b id="resonance-text">play 2 cards of one suit</b></div>
+        <button id="end-turn" type="button">END TURN ▸ <small>Space</small></button>
+        <p id="controls-hint">Click a card or press <b>1–5</b> · <b>Space</b> ends turn · <b>R</b> restarts</p>
+      </div>
+      <div id="keeper-portrait" aria-label="You, the lantern keeper">
+        <div id="keeper-hat"></div>
+        <div id="keeper-face"><span></span><span></span></div>
+        <div id="keeper-coat"></div>
+        <div id="keeper-name">YOU · LANTERN KEEPER</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="hand-row">
+    <div id="hand-label">YOUR HAND — counter her suit for <b>+4</b>, chain one suit for <b>RESONANCE</b></div>
+    <div id="player-hand"></div>
+  </section>
+
+  <div id="overlay">
+    <div id="overlay-card">
+      <div id="overlay-kicker">A LANTERN CARD DUEL</div>
+      <h2 id="overlay-title">MOTHLIGHT<br>GAMBIT</h2>
+      <p id="overlay-text"></p>
+      <div id="overlay-cards"></div>
+      <div id="suit-legend"></div>
+      <button id="overlay-button" type="button">LIGHT THE LANTERN ▸</button>
+      <p id="overlay-controls">Mouse or keys 1–5 play a card · Space ends your turn</p>
+    </div>
+  </div>
+</div>
+
+<script src="cards.js"></script>
+<script src="audio.js"></script>
+<script src="duel.js"></script>
+<script src="render.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
